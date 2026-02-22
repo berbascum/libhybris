@@ -23,7 +23,7 @@ Vcs-Git: https://gitlab.com/debian-pm/halium/libhybris.git
 Vcs-Browser: https://gitlab.com/debian-pm/halium/libhybris
 
 Package: libandroid-properties1
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Library to provide access to get, set and list Android properties
  Contains a library that provides access to get, set and list Android
@@ -32,14 +32,14 @@ Description: Library to provide access to get, set and list Android properties
 
 Package: libandroid-properties-dev
 Section: libdevel
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: libandroid-properties1 (= ${binary:Version}), ${misc:Depends}
 Description: Development headers files for libandroid-properties
  Contains the development files for use in applications that wants to get,
  set or list the Android properties.
 
 Package: libmedia1
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Library to provide access to the Android Media HAL
  Contains a library that provides access to the Android Media HAL,
@@ -51,7 +51,7 @@ Description: Library to provide access to the Android Media HAL
 
 Package: libmedia-dev
 Section: libdevel
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: android-headers,
          libmedia1 (= ${binary:Version}),
          ${misc:Depends}
@@ -63,7 +63,7 @@ Description: Development files for libmedia
  glibc systems.
 
 Package: libhardware2
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Library to provide access to the Android libhardware HAL
  Contains a library that provides access to the Android libhardware HAL,
@@ -75,7 +75,7 @@ Description: Library to provide access to the Android libhardware HAL
 
 Package: libhardware-dev
 Section: libdevel
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: android-headers,
          libhardware2 (= ${binary:Version}),
          ${misc:Depends}
@@ -88,7 +88,7 @@ Description: Development files for libhardware
  glibc systems.
 
 Package: libhybris-common1
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Common library that contains the Android linker and custom hooks
  Contains a common library that contains the Android linker, used to
@@ -99,7 +99,7 @@ Description: Common library that contains the Android linker and custom hooks
 
 Package: libhybris-common-dev
 Section: libdevel
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: libhybris-common1 (= ${binary:Version}), ${misc:Depends}
 Description: Development files for libhybris-common
  Contains the development files for the common library that contains the
@@ -110,7 +110,7 @@ Description: Development files for libhybris-common
  glibc systems.
 
 Package: libhybris
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: libandroid-properties1 (= ${binary:Version}),
          libhardware2,
          libmedia1,
@@ -122,7 +122,7 @@ Description: Allows one to run bionic-based HW adaptations in glibc systems - li
 
 Package: libhybris-dev
 Section: libdevel
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: android-headers,
          libandroid-properties-dev (= ${binary:Version}),
          libgles2-mesa-dev,
@@ -140,7 +140,7 @@ Description: Development headers and libraries for libhybris
 
 Package: libhybris-utils
 Section: utils
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: libhybris (= ${binary:Version}), ${misc:Depends}, ${shlibs:Depends}
 Description: Utilities to help working with the Android HW abstraction layer
  Contains utilities used to help working with Android HW abstraction layer.
@@ -150,7 +150,7 @@ Description: Utilities to help working with the Android HW abstraction layer
 
 Package: libhybris-test
 Section: devel
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 Depends: libhybris (= ${binary:Version}), ${misc:Depends}, ${shlibs:Depends}
 Description: Allows one to run bionic-based HW adaptations in glibc systems - tests
  Contains the test applications used to validate libhybris (needs Android
@@ -160,7 +160,7 @@ Description: Allows one to run bionic-based HW adaptations in glibc systems - te
  glibc systems.
 
 Package: flatpak-extension-gl-hybris
-Architecture: amd64 arm64 armhf i386
+Architecture: arm64
 # hard dependencies are not really needed since we're going to
 # copy the libraries anyway, but it's good to avoid eventual desyncs
 Depends: ${misc:Depends},
